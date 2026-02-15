@@ -1,0 +1,20 @@
+name: DailyQuests
+version: 1.0
+main: ru.viktor.dailyquests.DailyQuestsPlugin
+api-version: 1.20
+authors: [viktor_kell]
+description: Плагин ежедневных заданий с NPC и GUI.
+
+commands:
+  daily:
+    description: Открыть меню ежедневных заданий.
+    usage: /daily
+    aliases: [quests]
+  dailynpc:
+    description: Создать или управлять NPC ежедневных заданий.
+    usage: /dailynpc
+    permission: dailyquests.admin
+permissions:
+  dailyquests.admin:
+    description: Позволяет управлять NPC ежедневных заданий.
+    default: op
